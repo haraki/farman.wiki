@@ -1,6 +1,6 @@
 | Function | Key(Windows) | Key(macOS) | Customize | Implemented |
 |----------|--------------|------------|-----------|-------------|
-| Quit | Esc | ESC / Command + Q | ○ | ○ |
+| Quit | Esc | ESC  Command + Q | ○ | ○ |
 | Copy | C |  | ○ | ○ |
 | Move | M |  | ○ | ○ |
 | Remove | D |  | ○ | ○ |
