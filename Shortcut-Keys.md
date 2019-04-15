@@ -1,0 +1,22 @@
+| Function | Key(Windows) | Key(macOS) | Customize | Implemented |
+|----------|--------------|------------|-----------|-------------|
+| Quit | Esc | ESC / Command + Q | ○ | ○ |
+| Copy | C |  | ○ | ○ |
+| Move | M |  | ○ | ○ |
+| Remove | D |  | ○ | ○ |
+| Make directory | K |  | ○ | ○ |
+| Rename | R |  | ○ | ○ |
+| Attributes | A |  | ○ | ○ |
+| Open | Enter |  |  | ○ |
+| Open with Application | Shift + Enter |  |  | ○ |
+| Open with Text Viewer | Ctrl + T | Command + T | ○ | ○ |
+| Open with Hex Viewer | Ctrl + B | Command + B | ○ | ○ |
+| Open with Image Viewer | Ctrl + I | Command + I | ○ | ○ |
+| Single Pane | Ctrl + 1 | Command + 1 | ○ | ○ |
+| Dual Pane | Ctrl + 2 | Command + 2 | ○ | ○ |
+| Preferences | Ctrl + P | Command + , | ○ | ○ |
+| Sort Settings | S |  | ○ | ○ |
+| Filter Settings | F |  | ○ | ○ |
+| Help |  |  | ○ | ○ |
+| About |  |  | ○ | ○ |
+| Console ON/OFF |  |  | ○ | ○ |
