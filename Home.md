@@ -2,6 +2,9 @@ Welcome to the farman wiki!
 
 # What is "farman"?
 
+# Specification
+* [[Shortcut Keys]]
+
 # Using modules.
 * Qt
   * https://www.qt.io/
