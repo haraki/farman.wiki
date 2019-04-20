@@ -1,4 +1,4 @@
-| Function | Key(Windows) | Key(macOS) | Change Key Assign | Implemented |
+| Function | Key(Windows & Linux) | Key(macOS) | Change Key Assign | Implemented |
 |----------|--------------|------------|-----------|-------------|
 | Quit | Esc | ESC<br>Command + Q | ○ | ○ |
 | Copy | C | C | ○ | ○ |
