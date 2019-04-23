@@ -21,5 +21,8 @@
   `$ git clone https://github.com/haraki/farman.git`
 1. Qt Creator を起動し、clone したプロジェクトを読み込む
 1. qmake 及びビルドを実行
+1. ビルドが成功したら動作確認
+  ![スクリーンショット 2019-04-23 16 53 22](https://user-images.githubusercontent.com/2529849/56566035-bda67200-65ec-11e9-9a08-c6edd01b14fa.png)
+
 
 参考 : https://qiita.com/chlochan/items/53f1276522d03f460a81
