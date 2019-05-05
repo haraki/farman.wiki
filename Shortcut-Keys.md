@@ -5,7 +5,7 @@
 | Move | M | M | ○ | ○ |
 | Remove | D | D | ○ | ○ |
 | Make directory | K | K | ○ | ○ |
-| Make new file | N | N | ○ |  |
+| Create new file | N | N | ○ | ○ |
 | Rename | R | R | ○ | ○ |
 | Attributes | A | A | ○ | ○ |
 | Open | Enter | Enter |  | ○ |
