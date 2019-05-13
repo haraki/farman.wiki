@@ -6,7 +6,7 @@ Welcome to the farman wiki!
 * [[Build environment]]
 
 # Specification
-* [[Feature]]
+* [[Features]]
 
 # Using modules.
 * Qt
