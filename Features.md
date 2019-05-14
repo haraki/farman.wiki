@@ -100,6 +100,9 @@
 ## 環境設定
 ### 全般
 ### 外観
+#### Main
+#### Text Viewer
+#### Hex Viewer
+#### Image Viewer
 ### Folder View
-### Viewer
 ### 外部アプリケーション
