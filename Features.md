@@ -46,7 +46,7 @@
 | ヘルプを開く | ヘルプを表示する(詳細未定) ||| ×(#16) |
 | Aboutを開く | Aboutダイアログを開く ||| △(#62) |
 | コンソール表示 ON/OFF | コンソール表示の ON/OFF を切り替える ||| ○ |
-| 終了 | farman を終了する | Esc<br>Command + Q(M) | ○ | ○ |
+| 終了 | farman を終了する | Esc / Command + Q(M) | ○ | ○ |
 
 ## テキストビュアー
 | 機能 | 説明 | ショートカットキー<br>(W&L)…Windows & Linux<br>(M)…macOS | キー変更可 | 実装済 |
